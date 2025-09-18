@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Englebert&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import './base/bootstrap.min.css';
+@import './pages/slick.css';
+@import './base/base.css';
+@import './pages/home.css';
+@import './pages/products.css';

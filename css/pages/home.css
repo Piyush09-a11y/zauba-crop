@@ -1,0 +1,1090 @@
+.hero-section {
+    text-align: center;
+    position: relative;
+    padding-top: 10rem;
+    padding-bottom: 7.5rem;
+    min-height: 100vh;
+    background-image: url(../../assets/ic_hero_bg.png);
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+
+.hero-section-companies {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: right;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    color: var(--color-primary);
+}
+
+.hero-section-companies:focus {
+    outline: unset;
+    box-shadow: unset;
+}
+
+.hero-section-badge {
+    padding: 8px;
+    gap: 8px;
+    background: var(--color-primary);
+    border: 1px solid var(--color-white);
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.05);
+    border-radius: 20px;
+    color: var(--color-white);
+    display: inline-block;
+}
+
+.hero-section-badge span {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    font-size: 14px;
+    border-radius: 40px;
+    padding: 2px 10px;
+    font-weight: 500;
+}
+
+.hero-section h1 {
+    font-size: 56px;
+    line-height: 80px;
+    font-weight: 600;
+    color: var(--color-primary);
+    padding: 3rem 30px 76px;
+}
+
+.hero-section h1 span {
+    color: var(--color-accent);
+}
+
+.hero-section-search {
+    background: var(--color-white);
+    border: 1px solid var(--color-secondary);
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.05);
+    border-radius: 20px;
+    padding: 25px 30px;
+}
+
+.hero-section-search .btn-primary {
+    width: 124px;
+}
+
+.hero-section-tabs {
+    gap: 4px;
+}
+
+.hero-section-tabs a {
+    display: flex;
+    padding: 10px;
+    background: var(--color-white);
+    border-radius: 4px 4px 0px 0px;
+    text-decoration: none;
+    color: var(--color-gray);
+    font-weight: 600;
+}
+
+.hero-section-tabs a.active {
+    color: var(--color-accent);
+}
+
+.hero-section-tabs li {
+    list-style: none;
+}
+
+.hero-section-search input {
+    border: 0px;
+    width: calc(100% - 124px - 30px);
+    padding: 10px;
+    background-color: transparent;
+}
+
+.hero-section-search input:focus {
+    outline: unset;
+}
+
+.hero-section .company-detail {
+    max-width: 1920px;
+    margin: 0px auto;
+}
+
+
+.ai-feature {
+    padding: 120px 0;
+    text-align: center;
+}
+
+.sales-growth .img-fluid {
+    max-width: 572px;
+}
+
+
+
+.ai-feature h2 {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 72px;
+    padding-bottom: 48px;
+    color: var(--color-primary);
+}
+
+.ai-feature-card {
+    padding: 32px 24px;
+    background: var(--color-white);
+    border: 1px solid var(--color-secondary);
+    box-shadow: 34px 29px 48px rgba(214, 244, 255, 0.2);
+    border-radius: 20px;
+    height: 100%;
+}
+
+.ai-feature-card:hover {
+        box-shadow: 0px 0px 0px 4px var(--color-secondary);
+}
+
+.ai-feature-card h4 {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 36px;
+    padding: 20px 0;
+    color: var(--color-primary);
+}
+
+.ai-feature-card ul {
+    margin: 0;
+}
+
+.ai-feature-card p {
+    padding: 0;
+    text-align: left;
+
+
+}
+
+.ai-feature-card li {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-gray);
+}
+
+.pricing-list.prime {
+    padding-bottom: 0px;
+}
+
+
+.pricing-tab.premium h4,
+.pricing-tab.premium h2,
+.pricing-tab.premium p,
+.pricing-tab.premium h5,
+.pricing-tab.premium li {
+    color: white;
+}
+
+.pricing-tab .top-offer {
+    position: absolute;
+    /* stick it to the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 44px;
+    padding: 10px 0;
+    /* vertical padding for text */
+    margin: 0;
+    background-color: rgba(0, 174, 239, 1);
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    text-align: center;
+    /* optional, center the text */
+    color: #fff;
+    z-index: 2;
+    /* ensure it sits above other content */
+}
+
+
+
+
+.financial-institutions {
+    background-color: var(--color-secondary);
+    padding: 80px 0;
+}
+
+.financial-institutions-card {
+    position: relative;
+    height: 100%;
+    padding-right: 48px;
+    border-right: 1px solid var(--color-secondary-stroke);
+}
+
+.financial-institutions-card h5 sup {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    top: 0px;
+    vertical-align: top;
+}
+
+.col-12:last-child .financial-institutions-card {
+    border-right: unset;
+}
+
+.col-12:last-child .financial-institutions-card::after {
+    content: unset;
+}
+
+.financial-institutions-card::after {
+    position: absolute;
+    content: '';
+    width: 1px;
+    height: 50%;
+    background-color: var(--color-primary);
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 5px;
+    right: -1px;
+}
+
+.financial-institutions-card span {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-primary);
+}
+
+.financial-institutions-card h5 {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 72px;
+    color: var(--color-primary);
+}
+
+.financial-institutions-card label {
+    font-weight: 400;
+    font-style: Italic;
+    font-size: 14px;
+    color: var(--color-primary);
+    line-height: 20px;
+}
+
+.financial-institutions-card p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-gray);
+}
+
+.financial-institutions-badge {
+    padding: 10px 24px;
+    background: var(--color-white);
+    border-radius: 48px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 36px;
+    display: inline-block;
+    width: max-content;
+    margin: 0px auto;
+    color: var(--color-primary);
+}
+
+.research-ai {
+    padding: 120px 0px;
+}
+
+.research-ai-info h4 {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 72px;
+}
+
+.research-ai-info h5 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+}
+
+.research-ai-info li {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 36px;
+}
+
+.research-ai-info label {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 36px;
+    color: var(--color-secondary-stroke);
+}
+
+.research-ai-info p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 36px;
+    color: #F2F2F2;
+}
+
+.reviews-counts strong {
+    font-weight: 600;
+}
+
+.research-ai-info::before {
+    content: '';
+    background-image: url(../../assets/ic_research_shape_left.png);
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0;
+    z-index: -1;
+    top: 0;
+    width: 50%;
+    height: 100%;
+}
+
+.research-ai-info::after {
+    content: '';
+    background-image: url(../../assets/ic_research_shape_right.png);
+    background-repeat: no-repeat;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 180px;
+    height: 50%;
+}
+
+.research-ai-info {
+    position: relative;
+    background: var(--color-primary);
+    color: var(--color-white);
+    opacity: 1;
+    border-radius: 32px;
+    z-index: 1;
+    padding: 120px 80px;
+}
+
+.sales-growth,
+.company-reports,
+.credit {
+    padding: 120px 0;
+    position: relative;
+}
+
+/* .sales-growth:after {
+    height: 100%;
+    top: 0;
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+    content: '';
+    opacity: 0.62;
+    filter: blur(500px);
+    background: var(--color-white);
+} */
+
+.credit {
+    background-image: url(../../assets/ic_credit_bg.png);
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 570px 293px;
+}
+
+.credit .btn-primary {
+    max-width: 210px;
+}
+
+.sales-growth h4,
+.company-reports h4,
+.credit h4 {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 72px;
+    color: var(--color-primary);
+}
+
+.sales-growth p,
+.company-reports p,
+.credit p {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: var(--color-gray);
+}
+
+.credit-now {
+    max-width: 448px;
+}
+
+.company-reports .btn {
+    max-width: 179px;
+}
+
+.sales-growth .btn {
+    max-width: 180px;
+}
+
+.credit .btn {
+    max-width: 210px;
+}
+
+.sales-growth .btn,
+.company-reports .btn,
+.credit .btn {
+    margin-top: 48px;
+}
+
+.reviews-list {
+    border-radius: 30px;
+    border-width: 2px;
+    padding: 40px;
+    gap: 10px;
+    border: 2px solid var(--color-primary);
+}
+
+.reviews-list img {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.reviews-list .reviews-list-info p {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 36px;
+    color: var(--color-primary);
+}
+
+.reviews-list-info span {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-primary);
+}
+
+.reviews-list p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 36px;
+    color: var(--color-primary);
+}
+
+.reviews-list:hover p,
+.reviews-list:hover .reviews-list-info span,
+.reviews-list:hover .reviews-list-info p {
+    color: var(--color-white);
+}
+
+.reviews .slick-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reviews .slick-dots li {
+    list-style: none;
+    padding: 0 8px;
+}
+
+.reviews .slick-dots .slick-active button {
+    background-color: var(--color-primary);
+    width: 32px;
+}
+
+.reviews h4 {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 72px;
+    text-align: center;
+    color: var(--color-primary);
+}
+
+.reviews-counts img {
+    margin-right: -25px;
+}
+
+.reviews-counts .bg-white {
+    border-radius: 32px;
+}
+
+.reviews {
+    padding: 120px 0;
+    margin-bottom: 120px;
+}
+
+.reviews-counts p {
+    background: #D6F4FF40;
+    margin: 0;
+    border-radius: 32px;
+    gap: 10px;
+    padding-top: 12px;
+    padding-right: 24px;
+    padding-bottom: 12px;
+    padding-left: 24px;
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 30px;
+    text-align: center;
+    color: var(--color-gray);
+}
+
+.reviews .slick-dots button {
+    background-color: var(--color-secondary);
+    border: 0px;
+    width: 6px;
+    border-radius: 4px;
+    height: 6px;
+}
+
+.reviews-list:hover {
+    background-color: var(--color-primary);
+}
+
+.company-reports {
+    background-color: #EBFAFF;
+}
+
+.company-reports:after {
+    content: '';
+    background: var(--color-secondary);
+    opacity: 0.62;
+    filter: blur(550px);
+    width: 100%;
+    position: absolute;
+    height: 100%;
+    top: 0;
+    z-index: -1;
+}
+
+.credit h4 {
+    margin-bottom: 24px;
+}
+
+.credit-review {
+    border-bottom: 1px solid var(--color-secondary-stroke);
+    padding: 30px 0;
+}
+
+.credit-review:first-child {
+    padding-top: 0;
+}
+
+.credit-review-info h5 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+    color: var(--color-primary);
+}
+
+.credit .credit-review-info p {
+    font-size: 20px;
+}
+
+.credit-review-info p {
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--color-gray);
+    line-height: 36px;
+}
+
+.footer {
+    position: relative;
+    background-color: var(--color-primary);
+}
+
+.footer::after {
+    content: '';
+    position: absolute;
+    width: 733px;
+    height: 100%;
+    right: -364px;
+    bottom: 0px;
+    background: var(--color-secondary);
+    opacity: 0.1;
+    filter: blur(175px);
+}
+
+.footer-weblink {
+    margin-bottom: 48px;
+    display: block;
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    width: 443px;
+    height: 100%;
+    left: -134px;
+    top: 0px;
+    background: var(--color-white);
+    opacity: 0.15;
+    filter: blur(175px);
+}
+
+.grey-p-text {
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--color-gray);
+
+
+
+}
+
+.enterprise-solutions {
+    background-color: #E6F8FF;
+    padding: 120px 120px;
+    border-radius: 24px;
+    z-index: 1;
+    position: relative;
+    background-image: url(../../assets/ic_footer_bg_path.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: -150px;
+}
+
+.enterprise-solutions h5 {
+    font-weight: 600;
+    font-size: 48px;
+    padding-right: 10px;
+    line-height: 72px;
+    color: var(--color-primary);
+}
+
+.research-deep-head {
+    max-width: 450px;
+}
+
+.hero-section-search::after {
+    content: '(Explore all companies in India!)';
+    text-align: left;
+    font-family: "Englebert", cursive;
+    position: absolute;
+    color: var(--color-accent);
+    font-size: 16px;
+    width: 236px;
+    height: 177px;
+    right: -246px;
+    bottom: -90px;
+    background: url(../../assets/ic_home_search_explore.svg) no-repeat left center;
+    /* background-size: contain; */
+}
+
+/* .other-products {
+    height: 944px;
+    width: 199%;
+    border: 2px solid rgba(217, 117, 217, 1);
+    justify-content: center;
+    align-items: center;
+} */
+
+.btn-transparent {
+    background: transparent;
+    border: 1px solid rgba(0, 63, 92, 1);
+    border-radius: 9999px;
+    align-items: center;
+    color: var(--color-primary);
+    /* change text color as needed */
+    padding: 0.5rem 1rem;
+}
+
+.btn-transparent img {
+    margin-left: 0.5rem;
+    /* space between text and icon */
+}
+
+.changebox {
+    display: inline-block;
+    height: 80px;
+    overflow: hidden;
+    vertical-align: top;
+    position: relative;
+}
+
+.hero-section-heading {
+    max-width: 1100px;
+    margin: 0px auto;
+}
+
+.changebox span {
+    display: block;
+    height: 80px;
+    line-height: 80px;
+    animation: slide 5s infinite;
+}
+
+@keyframes slide {
+
+    0%,
+    15% {
+        transform: translateY(0);
+    }
+
+    20%,
+    35% {
+        transform: translateY(-80px);
+    }
+
+    40%,
+    55% {
+        transform: translateY(-160px);
+    }
+
+    60%,
+    75% {
+        transform: translateY(-240px);
+    }
+
+    80%,
+    95% {
+        transform: translateY(-320px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+    /* loop back */
+}
+
+.no-enterprise .footer-container {
+    padding-top: 81px;
+}
+
+.footer-container {
+    padding-top: 200px;
+}
+
+.footer-container ul {
+    padding: 0;
+    margin: 0;
+}
+
+.footer-container ul li {
+    list-style: none;
+}
+
+.footer-container .footer-social-links {
+    padding: 48px 0;
+}
+
+.footer-container .footer-links {
+    padding-top: 80px;
+}
+
+.footer-container .footer-links li {
+    padding: 0 28px;
+}
+
+.footer-container .footer-social-links li {
+    padding: 0 16px;
+}
+
+.footer-container .footer-links li a {
+    color: var(--color-white);
+    font-weight: 400;
+    font-size: 16px;
+    list-style: none;
+    line-height: 24px;
+    text-decoration: none;
+}
+
+.footer-container .footer-links li a:hover,
+.footer-weblink:hover {
+    color: var(--color-accent);
+}
+
+.footer-copyright {
+    padding: 24px 0;
+    border-top: 1px solid #d9d9d91a;
+}
+
+.footer-copyright p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--color-secondary-stroke);
+}
+
+.footer-copyright ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.footer-copyright ul li {
+    list-style: none;
+}
+
+.footer-copyright ul li:last-child a {
+    border-right: unset;
+}
+
+.footer-copyright ul a {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--color-secondary-stroke);
+    text-decoration: none;
+    padding: 0 12px;
+    border-right: 1px solid var(--color-secondary-stroke);
+
+}
+
+@media screen and (max-width: 1460px) {
+    .hero-section-search::after {
+        width: 120px;
+        right: -136px;
+        background-size: 70%;
+    }
+}
+@media screen and (max-width: 1340px) {
+    .hero-section-search::after {
+        content: unset;
+    }
+}
+
+@media screen and (max-width: 968px) {
+    .financial-institutions-badge {
+        width: auto;
+    }
+
+    .show.nav-menu {
+        display: flex !important;
+        background: #fff;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        padding: .5rem 24px;
+        left: 0;
+        z-index: 3;
+        justify-content: space-between;
+        flex-direction: column;
+    }
+
+    .nav-menu-logo {
+        width: 100%;
+    }
+
+    .navbar .dropdown:hover>.dropdown-menu,
+    .navbar .nav-item.dropdown .dropdown-menu.show {
+        display: block;
+        opacity: 1;
+        max-height: auto;
+    }
+
+    .navbar .nav-item.dropdown .dropdown-menu {
+        display: none;
+    }
+
+    .nav-menu .dropdown-menu,
+    .navbar-light .nav-menu .navbar-nav .nav-link {
+        padding: 0;
+    }
+
+    .navbar-light .nav-menu .navbar-nav .nav-item {
+        padding: 10px 0;
+    }
+
+    .nav-item.dropdown:hover .dropdown-menu {
+        box-shadow: unset;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .changebox, .changebox span {
+        height: 120px;
+        line-height: 60px;
+    }
+    .changebox span {
+            animation: slideMobile 5s infinite;
+    }
+    /* animation steps */
+@keyframes slideMobile {
+  0%, 15%   { transform: translateY(0); }
+  20%, 35%  { transform: translateY(-120px); }
+  40%, 55%  { transform: translateY(-240px); }
+  60%, 75%  { transform: translateY(-360px); }
+  80%, 95%  { transform: translateY(-480px); }
+  100%      { transform: translateY(0); } /* loop back */
+}
+    .enterprise-solutions {
+        padding: 60px 60px;
+    }
+
+    .footer-container .footer-links li {
+        padding: 0 12px;
+    }
+
+    .footer-copyright {
+        padding: 24px 10px;
+    }
+
+    .hero-section {
+        min-height: 100vh;
+        height: auto;
+    }
+
+    .hero-section h1 {
+        font-size: 45px;
+        line-height: 60px;
+    }
+
+    .ai-feature h2,
+    .research-ai-info h4,
+    .sales-growth h4,
+    .company-reports h4,
+    .credit h4,
+    .reviews h4,
+    .enterprise-solutions h5 {
+        font-size: 36px;
+        line-height: 54px;
+    }
+
+    .ai-feature-card h4,
+    .research-ai-info p,
+    .sales-growth p,
+    .company-reports p,
+    .credit p,
+    .reviews-counts p {
+        font-size: 20px;
+        line-height: 30px;
+    }
+
+    .credit-review-info h5 {
+        font-size: 25px;
+        line-height: 38px;
+    }
+
+    .ai-feature-card li {
+        font-size: 18px;
+        line-height: 27px;
+    }
+
+    .hero-section {
+        padding-bottom: 5rem;
+    }
+
+}
+
+@media screen and (max-width: 575px) {
+    .footer-container .footer-links li {
+        padding: 10px 12px;
+    }
+
+    .hero-section h1 {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .research-ai {
+        padding: 120px var(--bs-gutter-x, .75rem);
+    }
+
+    .research-ai-info {
+        margin: 0 var(--bs-gutter-x, .75rem);
+        padding: 60px 30px;
+    }
+
+    .financial-institutions-card {
+        border-right: unset;
+        border-bottom: 1px solid var(--color-secondary-stroke);
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+        height: auto;
+    }
+
+    .col-12:last-child .financial-institutions-card {
+        border-bottom: unset;
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+    }
+
+    .financial-institutions-card::after {
+        width: 50%;
+        height: 1px;
+        right: 50%;
+        bottom: -1px;
+        top: unset;
+        transform: translateX(50%);
+    }
+
+    .footer-social-links li {
+        margin-bottom: 20px;
+    }
+
+    .footer-copyright p {
+        text-align: center;
+    }
+}
+@media screen and (max-width: 575px) {
+    .ai-feature, .sales-growth, .company-reports, .credit, .reviews{
+            padding: 60px 0;
+    }
+    .hero-section-container{
+        width: 100%;
+    }
+    .hero-section-tabs{
+            overflow: scroll;
+    white-space: nowrap;
+    }
+    .reviews{
+        margin-bottom: 60px;
+    }
+    .research-ai{
+            padding: 60px var(--bs-gutter-x, .75rem);
+    }
+    .hero-section h1{
+        font-size: 32px;
+        line-height: 45px;
+        padding: 3rem 15px 50px;
+    }
+    .ai-feature h2, .research-ai-info h4,.research-ai-info h5, .sales-growth h4, .company-reports h4, .credit h4, .reviews h4, .enterprise-solutions h5, .financial-institutions-card h5{
+        font-size: 28px;
+        line-height: 42px;
+    }
+    .ai-feature-card h4, .research-ai-info p, .sales-growth p,.research-ai-info label,.research-ai-info li, .company-reports p, .credit p, .reviews-counts p,.financial-institutions-badge, .credit-review-info h5{
+        font-size: 18px;
+        line-height: 27px;
+    }
+    .ai-feature-card li,.financial-institutions-card span, .credit .credit-review-info p{
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .financial-institutions-card p,.btn{
+        font-size: 14px;
+        line-height: 21px;
+    }
+        .enterprise-solutions {
+        padding: 30px;
+    }
+    .research-ai-info{
+        margin: 0px;
+        padding: 40px 10px;
+    }
+    .footer-container .footer-links, .no-enterprise .footer-container{
+        padding-top: 40px;
+    }
+    .footer-container .footer-social-links{
+            padding: 28px 0;
+    }
+    .footer-weblink{
+        margin-bottom: 20px;
+    }
+}
+@media screen and (max-width: 390px) {
+    .changebox, .changebox span {
+        height: 80px;
+        line-height: 40px;
+    }
+    .changebox span {
+            animation: slideMobile 5s infinite;
+    }
+    /* animation steps */
+@keyframes slideMobile {
+  0%, 15%   { transform: translateY(0); }
+  20%, 35%  { transform: translateY(-80px); }
+  40%, 55%  { transform: translateY(-160px); }
+  60%, 75%  { transform: translateY(-240px); }
+  80%, 95%  { transform: translateY(-320px); }
+  100%      { transform: translateY(0); } /* loop back */
+}
+}

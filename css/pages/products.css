@@ -1,0 +1,612 @@
+.know-everything {
+    min-height: 592px;
+    height: auto;
+    padding-bottom: 60px;
+}
+
+.prospect-ai-hero {
+    padding-bottom: 120px;
+}
+
+.know-everything h1 {
+    padding-bottom: 24px;
+}
+
+.know-everything p {
+    max-width: 1014px;
+    margin: 0px auto;
+}
+
+.know-everything .discover-info p {
+    max-width: 750px;
+}
+
+.key-feature {
+    background: linear-gradient(180deg, rgba(235, 248, 253, 0.1) 0%, #EBF8FD 100%);
+    position: relative;
+    z-index: 1;
+}
+
+.key-feature::after {
+    content: '';
+    background-image: url(../../assets/ic_key_feature_bg.png);
+    position: absolute;
+    bottom: 0;
+    width: 570px;
+    height: 292px;
+    background-repeat: no-repeat;
+    left: 0;
+    background-size: contain;
+    z-index: -1;
+}
+
+.key-feature p {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    text-align: center;
+    color: var(--color-gray);
+}
+
+.key-feature-card {
+    border-radius: 12px;
+    border: 2px solid var(--color-secondary);
+    padding: 2rem;
+    height: 100%;
+    background-color: var(--color-white);
+    color: var(--color-primary);
+    box-shadow: 34px 29px 48px 0px #D6F4FF33;
+}
+
+.key-feature-card.prime-research {
+    height: 300px;
+    width: 448px;
+    padding: 12px;
+}
+
+.key-feature-card:hover {
+    background-color: rgba(0, 63, 92, 1);
+    color: var(--color-white);
+}
+
+.key-feature-card:hover svg path:first-child {
+    stroke: unset;
+}
+
+.key-feature-card:hover svg path {
+    stroke: var(--color-white);
+}
+
+.key-feature-card:hover p {
+    color: var(--color-white);
+}
+
+.key-feature-card p {
+    font-size: 16px;
+    font-weight: 400px;
+    line-height: 24px;
+    color: var(--color-gray);
+}
+
+.key-feature-card h4 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 36px;
+}
+
+.key-feature-card img {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.pricing {
+    padding-right: 48px;
+}
+
+.pricing:last-child {
+    padding-right: 0px;
+}
+
+.ai-feature h2.pricing-head {
+    padding-bottom: 24px;
+    margin-bottom: 0;
+}
+
+.pricing-plans p {
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--color-gray);
+    max-width: 1024px;
+    margin: 0px auto;
+}
+
+
+.pricing-list .company-research-ai {
+    max-width: 1000px;
+    margin: 0px auto;
+}
+
+.pricing-list .other-products {
+    max-width: 944px;
+    margin: 0px auto;
+}
+
+.pricing-list ul {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    color: var(--color-gray);
+
+}
+
+.pricing-list li a {
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-gray);
+    padding: 10px 0;
+    cursor: pointer;
+    transition: color 0.3s, text-decoration 0.3s;
+    font-weight: 400;
+    gap: 8px;
+    padding: 15px 28px;
+}
+
+.pricing-list li:hover a {
+    color: rgba(0, 63, 92, 1);
+    /* text-decoration: underline; */
+    text-decoration-color: rgba(0, 63, 92, 1);
+}
+
+.pricing-list li {
+    position: relative;
+}
+
+.pricing-list li a.active {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.pricing-list li a.active::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 120%;
+    /* 20% longer than text */
+    height: 3px;
+    background-color: rgba(0, 163, 255, 1);
+    border-radius: 2px;
+}
+
+.pricing-tab.premium {
+    border-radius: 34px;
+}
+
+.pricing-tab {
+    position: relative;
+    padding: 24px;
+    background: var(--color-white);
+    border: 1px solid var(--color-secondary-stroke);
+    box-shadow: 34px 29px 48px rgba(214, 244, 255, 0.2);
+    border-radius: 32px;
+    text-align: left;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: top right;
+}
+
+.pricing-tab h4 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+    color: var(--color-primary);
+}
+
+.pricing-tab h3 sup {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    top: 13px;
+    vertical-align: top;
+}
+
+.pricing-tab h3 {
+    font-weight: 600;
+    font-size: 48px;
+    padding-bottom: 0px;
+    line-height: 72px;
+    color: var(--color-primary);
+}
+
+.pricing-tab p {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-primary);
+}
+
+.pricing-tab h5 {
+    margin-bottom: 14px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 36px;
+    color: var(--color-primary);
+}
+
+.pricing-tab ul {
+    display: block;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+
+.pricing-tab ul li {
+    position: relative;
+    list-style: none;
+    padding: 10px 0;
+    padding-left: 40px;
+    /* space for the tick + desired margin */
+}
+
+.pricing-tab ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    /* top: 50%;
+    transform: translateY(-50%); */
+    width: 24px;
+    height: 24px;
+    background-image: url(../../assets/ic_small_tick.svg);
+    background-size: 24px 24px;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+.pricing-tab.premium {
+    background-color: rgb(0, 63, 92, 1);
+    background-image: url(../../assets/ic_pricing_premium.svg);
+    /* slightly different background */
+}
+
+.pricing-tab.premium h3 {
+    color: var(--color-white);
+}
+
+.pricing-tab.premium p {
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+.pricing-tab.premium span {
+    color: rgba(217, 217, 217, 1);
+    font-size: 14px;
+    margin-right: 5px;
+
+}
+
+.company-research-ai .row>[class*="col-"] {
+    padding: 0 26px;
+}
+
+.pricing-tab .top-offer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    font-weight: 500;
+    height: 44px;
+    padding: 10px 0;
+    margin: 0;
+    background-color: var(--color-accent);
+    border-top-left-radius: 32px;
+    border-top-right-radius: 32px;
+    text-align: center;
+    color: var(--color-white);
+    z-index: 1;
+}
+
+.other-products-card {
+    width: 100%;
+    padding: 32px;
+    border: 2px solid var(--color-secondary-stroke);
+    border-radius: 32px;
+    margin-bottom: 24px;
+}
+
+.other-products-card.prime {
+    margin-left: 450px;
+}
+
+.other-products-card h4 {
+    color: var(--color-primary);
+    text-align: left;
+    font-size: 32px;
+}
+
+.other-products-card .pricing h4 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 36px;
+    color: var(--color-primary);
+    text-align: right;
+}
+
+.other-products-card .pricing p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-gray);
+}
+
+.pricing-button {
+    max-width: 224px;
+    display: block;
+}
+
+
+.explore-book {
+    background-color: rgba(235, 250, 255, 1);
+    padding: 80px 120px;
+    text-align: center;
+    border-radius: 32px;
+    background-image: url(../../assets/ic_bg_vector.svg);
+    background-size: contain;
+    background-position-x: left;
+    background-repeat: no-repeat;
+    background-position: left;
+    margin-bottom: 120px;
+    position: relative;
+    z-index: 1;
+}
+
+.explore-book:after {
+    content: '';
+    background-image: url(../../assets/ic_bg_vector_explore.png);
+    position: absolute;
+    bottom: 0;
+    width: 169px;
+    height: 400px;
+    background-repeat: no-repeat;
+    right: 0;
+    background-size: contain;
+    z-index: -1;
+}
+
+.explore-book h5 {
+    /* font-weight: 600; */
+    font-size: 32px;
+    line-height: 48px;
+    text-align: center;
+    color: rgba(0, 63, 92, 1);
+}
+
+.pricing-tab.premium a {
+    background-color: var(--color-white);
+    color: var(--color-accent);
+}
+
+.pricing-tab.premium a:hover {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+}
+
+.pricing-tab.premium a:hover svg path {
+    stroke: var(--color-white);
+}
+
+.explore-book .btn-primary {
+    width: 188px;
+}
+
+.explore-book .btn-transparent {
+    width: 191px;
+}
+
+
+.prospect-ai-banner {
+    width: 100%;
+    padding: 120px 0;
+    background-image: linear-gradient(to top, rgba(235, 248, 253, 1), rgba(235, 248, 253, 0.1));
+}
+
+.prospect-ai-banner h2 {
+    font-size: 48px;
+    line-height: 72px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.ai-video {
+    max-width: 518px;
+    margin: 0px auto;
+}
+
+.prospect-tab {
+    border: 2px solid var(--color-secondary);
+    box-shadow: 34px 29px 48px 0px #D6F4FF33;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    display: flex;
+    text-align: left;
+    background-color: var(--color-white);
+    padding: 20px;
+}
+
+.prospect-tab h4 {
+    font-size: 24px;
+    line-height: 36px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.prospect-tab p {
+    font-size: 16px;
+    color: var(--color-gray);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.we-deliver {
+    padding: 120px 0;
+}
+
+.we-deliver h3 {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 72px;
+    text-align: center;
+    position: relative;
+    color: var(--color-primary);
+}
+
+/* .col-md-4 .we-deliver-card:last-child:after {
+    content: unset;
+} */
+
+.we-deliver-card p {
+    font-family: Public Sans;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: center;
+    color: var(--color-primary);
+}
+
+.we-deliver-card:after {
+    content: "";
+    position: absolute;
+    right: 0%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    opacity: 0.2;
+    height: 100%;
+    background-color: var(--color-primary);
+    border-radius: 2px;
+}
+
+.research-ai-info .btn {
+    width: 179px;
+    height: 56px;
+}
+
+.discover-para {
+    max-width: 1192px;
+    margin: 0px auto;
+
+}
+
+.know-everything .btn-primary {
+    width: 188px;
+}
+
+.know-everything .btn-transparent,
+.we-deliver .btn-transparent {
+    width: 191px;
+}
+
+.know-everything .discover-info .btn-primary,
+.we-deliver .btn-primary {
+    width: 295px;
+}
+
+@media screen and (max-width: 1200px) {
+    .ai-video {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 968px) {
+    .company-research-ai .row>[class*="col-"] {
+        padding: 0 calc(var(--bs-gutter-x) * .5);
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .we-deliver-card:after {
+        content: unset;
+    }
+
+    .explore-book {
+        padding: 40px 40px;
+    }
+
+    .pricing-tab {
+        height: auto;
+    }
+
+    .pricing-tab h4 {
+        font-size: 25px;
+    }
+
+    .sales-growth .img-fluid {
+        max-width: 100%;
+    }
+
+    .pricing-tab.premium {
+        padding-top: 50px;
+    }
+}
+
+@media screen and (max-width: 575px) {
+
+    .explore-book {
+        padding: 20px;
+    }
+
+    .pricing-list ul {
+        flex-wrap: unset;
+    }
+
+    .know-everything .discover-info .btn-primary,
+    .we-deliver .btn-primary {
+        width: auto;
+    }
+
+    .explore-book h5,
+    .pricing-tab h3,
+    .other-products-card h4,
+    .prospect-ai-banner h2,
+    .we-deliver h3 {
+        font-size: 28px;
+        line-height: 42px;
+    }
+
+    .key-feature p,
+    .pricing-plans p {
+        font-size: 18px;
+        line-height: 27px;
+    }
+
+    .pricing-tab ul {
+        font-size: 16px;
+    }
+
+    .pricing-tab p {
+        font-size: 14px;
+    }
+
+    .hero-section {
+        padding-top: 90px;
+    }
+
+    .prospect-ai-hero,
+    .hero-section {
+        padding-bottom: 60px;
+    }
+
+    .we-deliver,
+    .prospect-ai-banner {
+        padding: 60px 0;
+    }
+
+    .pricing-tab h4,
+    .pricing-tab h5 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+}

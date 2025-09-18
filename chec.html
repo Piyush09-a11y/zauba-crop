@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Slider Heading</title>
+  <style>
+    :root {
+      --color-primary: #1a237e; /* just example */
+    }
+
+    .hero-section h1 {
+      font-size: 56px;
+      line-height: 80px;
+      font-weight: 600;
+      color: var(--color-primary);
+      padding: 3rem 30px 76px;
+    }
+
+    .changebox {
+      display: inline-block;
+      height: 80px; /* equal to line-height of h1 */
+      overflow: hidden;
+      vertical-align: top;
+      position: relative;
+    }
+
+    .changebox span {
+      display: block;
+      height: 80px;       /* match line-height */
+      line-height: 80px;
+      animation: slide 12s infinite;
+    }
+
+    @keyframes slide {
+      0%, 15%   { transform: translateY(0); }
+      20%, 35%  { transform: translateY(-80px); }
+      40%, 55%  { transform: translateY(-160px); }
+      60%, 75%  { transform: translateY(-240px); }
+      80%, 95%  { transform: translateY(-320px); }
+      100%      { transform: translateY(0); } /* loop back */
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero-section">
+    <h1>
+      India’s Largest AI Research Platform for
+      <label class="changebox">
+        <span>Financial Due Diligence</span>
+        <span>Market Research</span>
+        <span>Sales Lead Generation</span>
+        <span>Competitor Analysis</span>
+        <span>Compliance Audit</span>
+      </label>
+    </h1>
+  </section>
+
+</body>
+</html>
